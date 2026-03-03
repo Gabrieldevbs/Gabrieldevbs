@@ -1,22 +1,51 @@
-Hello World!
+Olá, eu sou Gabriel Barbosa 👋
 
-Me chamo Gabriel,  Sou estudante de Ciência da Computação (3º semestre) e tenho grande interesse por automação, análise de dados, desenvolvimento web e inteligência artificial. 
-Sempre busco aprender mais, seja na faculdade ou por meio de estudos independentes.
+Desenvolvedor Backend focado em construir APIs escaláveis, seguras e bem estruturadas utilizando .NET e boas práticas de arquitetura.
 
-📚 Experiência e Conhecimentos
-- Lógica de Programação e POO (Python)
-- Automação de Processos (Selenium, OpenPyXL)
-- Banco de Dados (SQL)
-- Web Scraping (coleta e processamento de dados da web)
-- Análise de Dados (Pandas, Matplotlib)
+🚀 Sobre mim
 
-👨‍💻 Projetos Principais
+- 💻 Desenvolvedor Backend com foco em .NET e C#
 
-- Web Scraping para Consulta de Notas Universitárias↳ Um bot que permite a alunos consultar suas matérias e notas automaticamente ao inserir matrícula e senha.
-- Cotação de Moedas com API e Gráficos↳ Ferramenta que obtém cotações de moedas e exibe gráficos utilizando Matplotlib.
-- Gerador e Validador de CPF
+- 🧠 Forte base em Programação Orientada a Objetos (POO)
 
-✨ LinkedIn: www.linkedin.com/in/gabriel-barbosa0905
-🛈 Email: gabriel.barbosadsdev@gmail.com
+- 🏗️ Aplicação de conceitos de Clean Architecture e boas práticas
 
-Vamos conectar e construir algo incrível juntos! 💪
+- 🔐 Experiência com autenticação e autorização (JWT, claims, roles)
+
+- 🗄️ Modelagem e manipulação de banco de dados com PostgreSQL
+
+- 🐍 Desenvolvimento de scripts e automações com Python
+
+- 📚 Estudante de Ciência da Computação, sempre evoluindo tecnicamente
+
+- ⚡ Apaixonado por performance, organização de código e automação
+
+🛠️ No que eu costumo trabalhar
+
+- Desenvolvimento de APIs REST
+
+- CRUDs estruturados e bem organizados
+
+- Entity Framework Core
+
+- Async/Await e melhoria de performance
+
+- Versionamento com Git e GitHub
+
+💻 Stack Tecnológica
+
+👨‍💻 Backend
+
+- C#
+- .NET
+- ASP.NET Core
+- Entity Framework Core
+  
+🗄️ Banco de Dados
+- PostgreSQL
+- SQL
+
+🐍 Outros
+
+- Python
+- Git & GitHub
