@@ -1,51 +1,48 @@
-Olá, eu sou Gabriel Barbosa 👋
+# Olá, eu sou Gabriel Barbosa! 👋
 
-Desenvolvedor Backend focado em construir APIs escaláveis, seguras e bem estruturadas utilizando .NET e boas práticas de arquitetura.
+### 💻 Desenvolvedor Backend | C# | .NET
 
-🚀 Sobre mim
+Desenvolvedor Backend focado na construção de **APIs escaláveis, seguras e bem estruturadas**, utilizando .NET, C# e boas práticas de arquitetura de software.
 
-- 💻 Desenvolvedor Backend com foco em .NET e C#
+---
 
-- 🧠 Forte base em Programação Orientada a Objetos (POO)
+## 🚀 Sobre mim
 
-- 🏗️ Aplicação de conceitos de Clean Architecture e boas práticas
+- 💻 Desenvolvedor Backend com foco em **.NET e C#**.
+- 🧠 Forte base em **Programação Orientada a Objetos (POO)**.
+- 🏗️ Aplicação de conceitos de **Clean Architecture** e boas práticas de desenvolvimento.
+- 🔐 Experiência com autenticação e autorização utilizando **JWT, Claims e Roles**.
+- 🗄️ Modelagem e manipulação de bancos de dados com **PostgreSQL**.
+- 🐍 Desenvolvimento de scripts e automações com **Python**.
+- 📚 Estudante de Ciência da Computação, sempre buscando evolução técnica.
+- ⚡ Entusiasta de performance, organização de código e automação.
 
-- 🔐 Experiência com autenticação e autorização (JWT, claims, roles)
+## 🛠️ No que eu costumo trabalhar
 
-- 🗄️ Modelagem e manipulação de banco de dados com PostgreSQL
+- Desenvolvimento de **APIs REST**.
+- Implementação de operações CRUD estruturadas.
+- Integração e manipulação de dados com **Entity Framework Core**.
+- Programação assíncrona com **Async/Await**.
+- Aplicação de boas práticas e princípios de arquitetura.
+- Versionamento de código com **Git e GitHub**.
 
-- 🐍 Desenvolvimento de scripts e automações com Python
+## 💻 Stack Tecnológica
 
-- 📚 Estudante de Ciência da Computação, sempre evoluindo tecnicamente
-
-- ⚡ Apaixonado por performance, organização de código e automação
-
-🛠️ No que eu costumo trabalhar
-
-- Desenvolvimento de APIs REST
-
-- CRUDs estruturados e bem organizados
-
-- Entity Framework Core
-
-- Async/Await e melhoria de performance
-
-- Versionamento com Git e GitHub
-
-💻 Stack Tecnológica
-
-👨‍💻 Backend
-
+### 👨‍💻 Backend
 - C#
 - .NET
 - ASP.NET Core
 - Entity Framework Core
-  
-🗄️ Banco de Dados
+
+### 🗄️ Banco de Dados
 - PostgreSQL
 - SQL
 
-🐍 Outros
-
+### 🐍 Outros
 - Python
-- Git & GitHub
+- Git
+- GitHub
+
+---
+
+⭐ *Sempre aprendendo, construindo projetos e buscando novos desafios na área de desenvolvimento de software.*
